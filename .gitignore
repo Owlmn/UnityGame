@@ -1,5 +1,6 @@
 # --- Visual Studio / Rider / VS Code ---
 .vs/
+.vscode/
 .idea/
 *.sln
 *.csproj
@@ -95,6 +96,7 @@ InitTestScene*.unity*
 # Addressables default ignores, before user customizations
 /ServerData
 /[Aa]ssets/StreamingAssets/aa*
+./Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/*
 /[Aa]ssets/AddressableAssetsData/link.xml*
 /[Aa]ssets/Addressables_Temp*
 # By default, Addressables content builds will generate addressables_content_state.bin
